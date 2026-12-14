@@ -16,7 +16,6 @@ in {
     ./noctalia.nix
     ../nixos/stylix/theme-profiles.nix
     ../nixos/core.nix
-    ../nixos/thunar.nix
     ../nixos/audio.nix
     ../nixos/bluetooth.nix
     ../nixos/flatpak.nix
@@ -54,6 +53,7 @@ in {
     seahorse
     imv
     mpv
+    luciole
   ];
 
   # ── Session environment ────────────────────────────────────────────
@@ -85,7 +85,7 @@ in {
         # ── Hyprland Lua helpers ─────────────────────────────────────────
         mainMod = "SUPER";
         terminal = "kitty";
-        fileManager = "thunar";
+        fileManager = "luciole";
         browser = "zen-twilight";
 
         # `hl.dsp.<name>(args...)` as a raw Lua expression
