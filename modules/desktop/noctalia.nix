@@ -28,6 +28,7 @@
       shell.screenshot = {
         show_cursor = true;
         annotate = true;
+        save_to_file = false;
       };
       shell.screen_corners = {
         enabled = true;
